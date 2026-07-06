@@ -1,0 +1,53 @@
+[
+  {
+    "event": "Australia 2026",
+    "round": 1,
+    "standings": [
+      {
+        "pos": "DNF",
+        "rider": "08 Mar",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "15 Mar",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "29 Mar",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "03 May",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "24 May",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "07 Jun",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "14 Jun",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "28 Jun",
+        "points": "0"
+      },
+      {
+        "pos": "DNF",
+        "rider": "05 Jul",
+        "points": "0"
+      }
+    ]
+  }
+]
